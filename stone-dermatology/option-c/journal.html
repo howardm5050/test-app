@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journal · Stone Dermatology</title>
+<meta name="description" content="Stone Dermatology: medical, surgical and cosmetic dermatology in Sterling Heights, Michigan. A family practice since 1956. (586) 685-3285.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
+<style>
+  html{scroll-behavior:smooth}
+  .display{letter-spacing:-0.03em;line-height:1}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378}
+  .numeral{font-weight:500;letter-spacing:-0.05em;line-height:.85;font-size:clamp(96px,12vw,160px);pointer-events:none;user-select:none}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:4px;font-weight:500;font-size:15px;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+  .btn-copper{background:#B5713C;color:#fff}.btn-copper:hover{background:#9A5E31}
+  .btn-outline{border:1.5px solid #17191B;color:#17191B}.btn-outline:hover{background:#17191B;color:#F5F2EC}
+  .btn-outline-light{border:1.5px solid rgba(245,242,236,.7);color:#F5F2EC}.btn-outline-light:hover{background:#F5F2EC;color:#17191B}
+  :focus-visible{outline:3px solid #B5713C;outline-offset:3px}
+  .band img{transition:transform 1.2s ease}.band:hover img{transform:scale(1.03)}
+  .reveal{opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease}.reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.band img{transition:none}}
+  /* journal cards rendered by the shared feed script */
+  .post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .post-card{background:#fff;border:1px solid #D9D3C8}
+  .post-card__link{display:flex;flex-direction:column;height:100%;padding:32px;text-decoration:none;color:#17191B}
+  .post-card__link:hover .post-card__title{color:#B5713C}
+  .post-card__meta{display:flex;gap:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378;margin-bottom:18px}
+  .post-card__cat{color:#B5713C}
+  .post-card__title{font-size:24px;font-weight:500;letter-spacing:-0.02em;line-height:1.15;margin:0 0 12px;transition:color .15s}
+  .post-card__dek{font-size:15px;line-height:1.55;color:#6B7378;margin:0 0 24px}
+  .post-card__more{margin-top:auto;font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+  .post-empty{color:#6B7378;grid-column:1/-1}
+  .post{max-width:760px;margin:0 auto;padding:96px 24px 120px}
+  .post__meta{display:flex;gap:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378;margin-bottom:24px}
+  .post__title{font-size:clamp(40px,5vw,64px);font-weight:500;letter-spacing:-0.03em;line-height:1;margin:0 0 24px}
+  .post__dek{font-size:22px;line-height:1.45;color:#6B7378;margin:0}
+  .post__body{margin-top:48px;font-size:18px;line-height:1.7}.post__body p{margin:0 0 26px}
+  .post__foot{margin-top:64px;padding-top:36px;border-top:1px solid #D9D3C8}
+  .post__note{font-size:14px;color:#6B7378;padding:18px 20px;background:#E8E2D8;margin:0 0 44px}
+  .post__more-title{font-size:28px;font-weight:500;letter-spacing:-0.02em;margin:0 0 24px}
+  .post-grid--compact{grid-template-columns:1fr}.post-grid--compact .post-card__dek{display:none}
+  @media (max-width:900px){.post-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="font-sans text-graphite bg-ivory antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur border-b border-line">
+    <div class="max-w-wrap mx-auto px-6 h-20 flex items-center justify-between gap-8">
+      <a id="nav-logo" href="index.html" class="flex items-center gap-3 no-underline">
+        <img src="../assets/img/current-logo.png" alt="Stone Dermatology" class="h-12 w-auto">
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-8 text-[15px] font-medium">
+        <a id="nav-medical" href="index.html#care">Medical</a>
+        <a id="nav-surgical" href="index.html#care">Surgical</a>
+        <a id="nav-spa" href="index.html#spa">Cosmetic &amp; Spa</a>
+        <a id="nav-providers" href="index.html#providers">Providers</a>
+        <a id="nav-journal" href="journal.html">Journal</a>
+        <a id="nav-visit" href="index.html#visit">Visit</a>
+      </nav>
+      <div class="flex items-center gap-6">
+        <a id="nav-phone" href="tel:+15866853285" class="hidden md:inline text-[15px] font-medium">(586) 685-3285</a>
+        <a id="nav-cta" href="index.html#visit" class="btn btn-copper !py-3 !px-5 text-sm">Request an appointment</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="bg-bone py-20 lg:py-28"><div class="max-w-wrap mx-auto px-6"><p class="eyebrow">Journal · A new post every week or two</p><h1 class="display font-medium text-[48px] lg:text-[72px] mt-4">Skin advice for a Michigan climate.</h1><p class="text-slate text-lg mt-6 max-w-xl">Short, practical posts from our providers on the conditions and seasons we see most in Sterling Heights. Latest: <strong class="text-graphite" data-latest-date></strong>.</p></div></section>
+  <section class="py-20 lg:py-28"><div class="max-w-wrap mx-auto px-6"><div class="post-grid" id="all-posts"></div></div></section>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="bg-graphite text-ivory/75">
+    <div class="max-w-wrap mx-auto px-6 pt-20 pb-10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <div class="inline-block bg-white p-2"><img src="../assets/img/current-logo.png" alt="Stone Dermatology" class="h-10 w-auto"></div>
+          <p class="mt-6 max-w-xs text-[15px] leading-relaxed">Medical, surgical and cosmetic dermatology in Sterling Heights, Michigan. Family practice since 1956.</p>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Care</p>
+          <ul class="space-y-3 text-[15px]">
+            <li><a id="f-medical" href="index.html#care">Medical dermatology</a></li>
+            <li><a id="f-surgical" href="index.html#care">Surgical dermatology</a></li>
+            <li><a id="f-spa" href="index.html#spa">Esthetic Dermatology Spa</a></li>
+            <li><a id="f-journal" href="journal.html">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Patients</p>
+          <ul class="space-y-3 text-[15px]">
+            <li><a id="f-appt" href="index.html#visit">Request an appointment</a></li>
+            <li><a id="f-insurance" href="index.html#visit">Insurance &amp; first visit</a></li>
+            <li><a id="f-portal" href="#portal">Patient portal</a></li>
+            <li><a id="f-forms" href="#forms">New patient forms</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Office</p>
+          <ul class="space-y-3 text-[15px]">
+            <li>14460 Lakeside Circle, Suite 100<br>Sterling Heights, MI 48313</li>
+            <li><a id="f-phone" href="tel:+15866853285">(586) 685-3285</a> · Fax (586) 685-3286</li>
+            <li><a id="f-email" href="mailto:stone.derm@gmail.com">stone.derm@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-16 pt-6 border-t border-ivory/15 flex flex-wrap justify-between gap-4 text-xs text-ivory/50">
+        <span>© 2026 Stone Dermatology</span><span>Privacy · Accessibility · Notice of privacy practices</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- mobile sticky bar -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 border-t border-line bg-ivory">
+    <a id="m-call" href="tel:+15866853285" class="flex items-center justify-center gap-2 h-14 font-medium text-[15px]"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+    <a id="m-book" href="index.html#visit" class="flex items-center justify-center h-14 font-medium text-[15px] bg-copper text-white">Request an appointment</a>
+  </div>
+  <a href="../index.html" class="fixed left-4 bottom-20 lg:bottom-4 z-[60] text-[11px] tracking-[.1em] uppercase font-medium bg-graphite text-ivory px-3 py-2 no-underline opacity-90">Design concept C · back to options</a>
+</div>
+<script>
+(function(){if(!('IntersectionObserver' in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))})();
+</script>
+<script src="../assets/posts.js"></script>
+<script>StonePosts.renderList('#all-posts');</script>
+</body>
+</html>

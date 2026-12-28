@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone Dermatology · Sterling Heights, Michigan · Option C</title>
+<meta name="description" content="Stone Dermatology: medical, surgical and cosmetic dermatology in Sterling Heights, Michigan. A family practice since 1956. (586) 685-3285.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tailwind.css">
+<style>
+  html{scroll-behavior:smooth}
+  .display{letter-spacing:-0.03em;line-height:1}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378}
+  .numeral{font-weight:500;letter-spacing:-0.05em;line-height:.85;font-size:clamp(96px,12vw,160px);pointer-events:none;user-select:none}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:4px;font-weight:500;font-size:15px;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+  .btn-copper{background:#B5713C;color:#fff}.btn-copper:hover{background:#9A5E31}
+  .btn-outline{border:1.5px solid #17191B;color:#17191B}.btn-outline:hover{background:#17191B;color:#F5F2EC}
+  .btn-outline-light{border:1.5px solid rgba(245,242,236,.7);color:#F5F2EC}.btn-outline-light:hover{background:#F5F2EC;color:#17191B}
+  :focus-visible{outline:3px solid #B5713C;outline-offset:3px}
+  .band img{transition:transform 1.2s ease}.band:hover img{transform:scale(1.03)}
+  .reveal{opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease}.reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.band img{transition:none}}
+  /* journal cards rendered by the shared feed script */
+  .post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .post-card{background:#fff;border:1px solid #D9D3C8}
+  .post-card__link{display:flex;flex-direction:column;height:100%;padding:32px;text-decoration:none;color:#17191B}
+  .post-card__link:hover .post-card__title{color:#B5713C}
+  .post-card__meta{display:flex;gap:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378;margin-bottom:18px}
+  .post-card__cat{color:#B5713C}
+  .post-card__title{font-size:24px;font-weight:500;letter-spacing:-0.02em;line-height:1.15;margin:0 0 12px;transition:color .15s}
+  .post-card__dek{font-size:15px;line-height:1.55;color:#6B7378;margin:0 0 24px}
+  .post-card__more{margin-top:auto;font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+  .post-empty{color:#6B7378;grid-column:1/-1}
+  .post{max-width:760px;margin:0 auto;padding:96px 24px 120px}
+  .post__meta{display:flex;gap:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:#6B7378;margin-bottom:24px}
+  .post__title{font-size:clamp(40px,5vw,64px);font-weight:500;letter-spacing:-0.03em;line-height:1;margin:0 0 24px}
+  .post__dek{font-size:22px;line-height:1.45;color:#6B7378;margin:0}
+  .post__body{margin-top:48px;font-size:18px;line-height:1.7}.post__body p{margin:0 0 26px}
+  .post__foot{margin-top:64px;padding-top:36px;border-top:1px solid #D9D3C8}
+  .post__note{font-size:14px;color:#6B7378;padding:18px 20px;background:#E8E2D8;margin:0 0 44px}
+  .post__more-title{font-size:28px;font-weight:500;letter-spacing:-0.02em;margin:0 0 24px}
+  .post-grid--compact{grid-template-columns:1fr}.post-grid--compact .post-card__dek{display:none}
+  @media (max-width:900px){.post-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="font-sans text-graphite bg-ivory antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-ivory/95 backdrop-blur border-b border-line">
+    <div class="max-w-wrap mx-auto px-6 h-20 flex items-center justify-between gap-8">
+      <a id="nav-logo" href="index.html" class="flex items-center gap-3 no-underline">
+        <img src="../assets/img/current-logo.png" alt="Stone Dermatology" class="h-12 w-auto">
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-8 text-[15px] font-medium">
+        <a id="nav-medical" href="index.html#care">Medical</a>
+        <a id="nav-surgical" href="index.html#care">Surgical</a>
+        <a id="nav-spa" href="index.html#spa">Cosmetic &amp; Spa</a>
+        <a id="nav-providers" href="index.html#providers">Providers</a>
+        <a id="nav-journal" href="journal.html">Journal</a>
+        <a id="nav-visit" href="index.html#visit">Visit</a>
+      </nav>
+      <div class="flex items-center gap-6">
+        <a id="nav-phone" href="tel:+15866853285" class="hidden md:inline text-[15px] font-medium">(586) 685-3285</a>
+        <a id="nav-cta" href="index.html#visit" class="btn btn-copper !py-3 !px-5 text-sm">Request an appointment</a>
+      </div>
+    </div>
+  </header>
+
+    <main>
+  <!-- HERO -->
+  <section class="relative bg-graphite text-ivory overflow-hidden band">
+    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=2400&q=80" alt="" class="absolute inset-0 w-full h-full object-cover opacity-45">
+    <div class="absolute inset-0 bg-gradient-to-r from-graphite via-graphite/70 to-graphite/20"></div>
+    <div class="relative max-w-wrap mx-auto px-6 pt-32 pb-28 lg:pt-44 lg:pb-40">
+      <p class="eyebrow !text-ivory/70">Dermatology · Sterling Heights, Michigan</p>
+      <h1 class="display font-medium text-[56px] md:text-[80px] lg:text-[96px] mt-6 max-w-4xl">Seventy years of skin care in Sterling Heights.</h1>
+      <p class="mt-8 max-w-xl text-lg text-ivory/80 leading-relaxed">Medical, surgical and cosmetic dermatology from a family practice founded in 1956. Same-day appointments are usually available.</p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a id="hero-book" href="index.html#visit" class="btn btn-copper">Request an appointment</a>
+        <a id="hero-call" href="tel:+15866853285" class="btn btn-outline-light">Call (586) 685-3285</a>
+      </div>
+      <ul class="mt-14 flex flex-wrap gap-x-10 gap-y-3 text-sm text-ivory/75 list-none p-0 m-0">
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-copper"></span>Same-day appointments usually available</li>
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-copper"></span>Evening &amp; Saturday hours</li>
+        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-copper"></span>Board-certified dermatologist</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CARE LANES -->
+  <section id="care" class="py-24 lg:py-32">
+    <div class="max-w-wrap mx-auto px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-end mb-16 reveal">
+        <div class="lg:col-span-7">
+          <p class="eyebrow">What we treat</p>
+          <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">Three kinds of care. One office on Lakeside Circle.</h2>
+        </div>
+        <p class="lg:col-span-5 text-slate text-lg leading-relaxed">Most concerns are diagnosed and treated at the first visit. Procedures happen here, under local anesthetic, not at a hospital. No referral needed.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white border border-line p-9 flex flex-col reveal">
+          <p class="eyebrow">Medical</p>
+          <h3 class="display font-medium text-3xl mt-3">Diagnose &amp; treat</h3>
+          <p class="text-slate mt-4 text-[15px] leading-relaxed">Skin, hair and nail conditions for children and adults.</p>
+          <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2 text-[15px] list-none p-0">
+            <li>Acne</li><li>Eczema</li><li>Psoriasis</li><li>Rosacea</li><li>Rashes &amp; hives</li><li>Warts</li><li>Hair loss</li><li>Nail disorders</li>
+          </ul>
+          <a id="care-medical" href="index.html#visit" class="mt-auto pt-8 text-sm font-medium tracking-[.1em] uppercase inline-flex items-center gap-2">Book a medical visit <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+        <article class="bg-white border border-line p-9 flex flex-col reveal">
+          <p class="eyebrow">Surgical</p>
+          <h3 class="display font-medium text-3xl mt-3">Check &amp; remove</h3>
+          <p class="text-slate mt-4 text-[15px] leading-relaxed">Skin cancer detection and treatment, and removal of growths.</p>
+          <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2 text-[15px] list-none p-0">
+            <li>Skin cancer screening</li><li>Biopsies</li><li>Excisions</li><li>Mole removal</li><li>Cyst removal</li><li>Precancer treatment</li><li>Skin tags</li><li>Scar care</li>
+          </ul>
+          <a id="care-surgical" href="index.html#skincheck" class="mt-auto pt-8 text-sm font-medium tracking-[.1em] uppercase inline-flex items-center gap-2">About skin checks <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+        <article class="bg-white border border-line p-9 flex flex-col reveal">
+          <p class="eyebrow">Cosmetic</p>
+          <h3 class="display font-medium text-3xl mt-3">Refine &amp; restore</h3>
+          <p class="text-slate mt-4 text-[15px] leading-relaxed">Injectables, lasers and body treatments in our Esthetic Dermatology Spa.</p>
+          <ul class="mt-6 grid grid-cols-2 gap-x-4 gap-y-2 text-[15px] list-none p-0">
+            <li>Botox®</li><li>Juvéderm®</li><li>Kybella®</li><li>Excel V+ laser</li><li>CoolPeel CO2</li><li>VirtueRF</li><li>PicoSure Pro</li><li>Sclerotherapy</li>
+          </ul>
+          <a id="care-cosmetic" href="index.html#spa" class="mt-auto pt-8 text-sm font-medium tracking-[.1em] uppercase inline-flex items-center gap-2">See the full menu <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKIN CHECK -->
+  <section id="skincheck" class="bg-graphite text-ivory py-24 lg:py-32 relative overflow-hidden">
+    <span aria-hidden="true" class="numeral absolute -top-6 right-6 text-ivory/[.06]">15</span>
+    <div class="relative max-w-wrap mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6">
+        <p class="eyebrow !text-copper">Skin cancer screening</p>
+        <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">A full-body skin exam takes fifteen minutes.</h2>
+        <p class="mt-6 text-ivory/75 text-lg leading-relaxed max-w-lg">One in five Americans develops skin cancer by age 70. Found early, almost all of it is curable. If a spot is new, changing, or just bothering you, this is the visit to book.</p>
+        <a id="skincheck-book" href="index.html#visit" class="btn btn-copper mt-10">Schedule a skin check</a>
+      </div>
+      <ol class="lg:col-span-6 list-none p-0 m-0 grid gap-px bg-ivory/10">
+        <li class="bg-graphite p-7 grid grid-cols-[72px_1fr] gap-6"><span class="display font-medium text-4xl text-copper">01</span><span class="text-ivory/85 leading-relaxed">Tell us about any spots that have changed, itched or bled, and your history of sun exposure or prior skin cancer.</span></li>
+        <li class="bg-graphite p-7 grid grid-cols-[72px_1fr] gap-6"><span class="display font-medium text-4xl text-copper">02</span><span class="text-ivory/85 leading-relaxed">Your provider examines the skin head to toe with a dermatoscope, a polarized-light magnifier that shows structure beneath the surface.</span></li>
+        <li class="bg-graphite p-7 grid grid-cols-[72px_1fr] gap-6"><span class="display font-medium text-4xl text-copper">03</span><span class="text-ivory/85 leading-relaxed">If a spot needs testing, the biopsy is done the same visit under local anesthetic. Results are usually back within a week.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PROVIDERS -->
+  <section id="providers" class="py-24 lg:py-32 relative overflow-hidden">
+    <span aria-hidden="true" class="numeral absolute top-10 -left-2 text-bone">3</span>
+    <div class="relative max-w-wrap mx-auto px-6">
+      <div class="lg:pl-40 mb-16 reveal">
+        <p class="eyebrow">Providers</p>
+        <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">Three providers. One standard of care.</h2>
+        <p class="text-slate text-lg mt-6 max-w-xl leading-relaxed">A board-certified dermatologist and two experienced dermatology physician assistants. Patients see the same provider visit after visit.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="reveal">
+          <div class="aspect-[3/4] overflow-hidden bg-bone"><img src="../assets/img/richard-stone.jpg" alt="Dr. Richard A. Stone" class="w-full h-full object-cover"></div>
+          <h3 class="display font-medium text-2xl mt-6">Richard A. Stone, MD</h3>
+          <p class="eyebrow mt-2 !text-copper">Board-certified dermatologist</p>
+          <p class="text-slate text-[15px] leading-relaxed mt-4">Wayne State University medical school and residency. Member, American Academy of Dermatology. Retired Major General, U.S. Army Reserve, and author of <em>Save Every Life You Can</em>.</p>
+        </article>
+        <article class="reveal">
+          <div class="aspect-[3/4] overflow-hidden bg-bone"><img src="../assets/img/colleen-pingston.jpg" alt="Colleen Pingston, PA-C" class="w-full h-full object-cover"></div>
+          <h3 class="display font-medium text-2xl mt-6">Colleen Pingston, PA-C</h3>
+          <p class="eyebrow mt-2 !text-copper">Certified Physician Assistant</p>
+          <p class="text-slate text-[15px] leading-relaxed mt-4">Michigan State University; Master's in Physician Assistant Studies, Wayne State. General, surgical and cosmetic dermatology. Past Vice President, Michigan Dermatology Physician Assistants.</p>
+        </article>
+        <article class="reveal">
+          <div class="aspect-[3/4] overflow-hidden bg-bone"><img src="../assets/img/teri-custer.jpg" alt="Teri Custer, DMSc, PA-C" class="w-full h-full object-cover"></div>
+          <h3 class="display font-medium text-2xl mt-6">Teri Custer, DMSc, PA-C</h3>
+          <p class="eyebrow mt-2 !text-copper">Physician Assistant · Doctor of Medical Science</p>
+          <p class="text-slate text-[15px] leading-relaxed mt-4">University of Michigan, University of Detroit Mercy, University of Lynchburg. Skin cancer, exams, acne and psoriasis, plus Botox®, Kybella®, fillers, lasers and sclerotherapy. Fluent in Polish.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPA -->
+  <section id="spa" class="bg-bone py-24 lg:py-32">
+    <div class="max-w-wrap mx-auto px-6 grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 band aspect-[4/5] overflow-hidden bg-graphite/10 reveal">
+        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=80" alt="" class="w-full h-full object-cover">
+      </div>
+      <div class="lg:col-span-7 reveal">
+        <p class="eyebrow">Esthetic Dermatology Spa</p>
+        <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">The treatment menu.</h2>
+        <p class="text-slate text-lg mt-6 leading-relaxed">Every cosmetic treatment is supervised by a dermatologist. Treatments earn Allē rewards points.</p>
+        <dl class="mt-10 grid md:grid-cols-2 gap-x-10 border-t border-copper">
+          <div class="py-4 border-b border-line"><dt class="font-medium">Botox®</dt><dd class="text-slate text-sm">forehead, crow's feet, frown lines</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Juvéderm® collection</dt><dd class="text-slate text-sm">Ultra, Volbella, Vollure, Voluma, Volux</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Kybella®</dt><dd class="text-slate text-sm">under-chin fullness</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Excel V+ laser</dt><dd class="text-slate text-sm">vascular and pigmented lesions, warts</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Laser Genesis</dt><dd class="text-slate text-sm">monthly collagen rejuvenation</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">CoolPeel CO2</dt><dd class="text-slate text-sm">resurfacing for lines, sun damage, pores</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">VirtueRF microneedling</dt><dd class="text-slate text-sm">texture, tightening</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">PicoSure Pro</dt><dd class="text-slate text-sm">tattoo removal, pigment, acne scars</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">truSculpt™</dt><dd class="text-slate text-sm">non-surgical body contouring</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Sclerotherapy</dt><dd class="text-slate text-sm">spider veins</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Peels &amp; microdermabrasion</dt><dd class="text-slate text-sm">glycolic, salicylic, lactic; diamond tip</dd></div>
+          <div class="py-4 border-b border-line"><dt class="font-medium">Ear piercing</dt><dd class="text-slate text-sm">sterile Studex studs, gold or silver</dd></div>
+        </dl>
+        <a id="spa-book" href="index.html#visit" class="btn btn-outline mt-10">Book a cosmetic consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" class="py-24 lg:py-32">
+    <div class="max-w-wrap mx-auto px-6">
+      <div class="flex flex-wrap items-end justify-between gap-8 mb-14 reveal">
+        <div>
+          <p class="eyebrow">Journal · A new post every week or two</p>
+          <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">Skin advice for a Michigan climate.</h2>
+        </div>
+        <a id="journal-all" href="journal.html" class="text-sm font-medium tracking-[.1em] uppercase inline-flex items-center gap-2">All posts <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="post-grid" id="latest-posts"></div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit" class="bg-white border-t border-line py-24 lg:py-32 relative overflow-hidden">
+    <span aria-hidden="true" class="numeral absolute -bottom-8 right-6 text-bone">1956</span>
+    <div class="relative max-w-wrap mx-auto px-6 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-6 reveal">
+        <p class="eyebrow">Visit</p>
+        <h2 class="display font-medium text-[44px] lg:text-[56px] mt-4">Lakeside Circle, Sterling Heights.</h2>
+        <dl class="mt-10 grid grid-cols-[88px_1fr] md:grid-cols-[120px_1fr] gap-y-6 gap-x-6 text-[15px]">
+          <dt class="eyebrow pt-1">Address</dt><dd>14460 Lakeside Circle, Suite 100<br>Sterling Heights, MI 48313<br><a id="visit-directions" href="https://maps.google.com/?q=14460+Lakeside+Circle+Suite+100+Sterling+Heights+MI+48313" class="underline underline-offset-4">Directions</a></dd>
+          <dt class="eyebrow pt-1">Contact</dt><dd><a id="visit-phone" href="tel:+15866853285">(586) 685-3285</a> · Fax (586) 685-3286<br><a id="visit-email" href="mailto:stone.derm@gmail.com">stone.derm@gmail.com</a></dd>
+          <dt class="eyebrow pt-1">Hours</dt><dd>
+            <table class="text-[15px]"><tbody>
+              <tr><td class="pr-6 py-0.5 text-slate">Mon</td><td>8:30 am – 5:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Tue</td><td>8:30 am – 5:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Wed</td><td>8:30 am – 8:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Thu</td><td>8:30 am – 5:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Fri</td><td>7:00 am – 5:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Sat</td><td>8:00 am – 3:00 pm</td></tr>
+              <tr><td class="pr-6 py-0.5 text-slate">Sun</td><td>Closed</td></tr>
+            </tbody></table>
+            <p class="text-slate text-xs mt-3">Hours may vary. Same-day appointments are usually available; please call.</p></dd>
+          <dt class="eyebrow pt-1">Insurance</dt><dd>Most major commercial plans and Medicare. We do not participate with Medicaid. Please call to confirm your plan.</dd>
+          <dt class="eyebrow pt-1">First visit</dt><dd>Bring your insurance card, photo ID, medication list and pharmacy. Arrive ten minutes early. <a id="visit-forms" href="#forms" class="underline underline-offset-4">New patient forms</a> · <a id="visit-portal" href="#portal" class="underline underline-offset-4">Patient portal</a></dd>
+        </dl>
+      </div>
+      <form class="lg:col-span-6 bg-ivory border border-line p-9 reveal" name="appointment" method="POST" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="appointment">
+        <p class="hidden"><label>Company<input name="company"></label></p>
+        <h3 class="display font-medium text-3xl">Request an appointment</h3>
+        <p class="text-slate text-[15px] mt-3 mb-8">We will call within one business day to confirm a time. For urgent concerns, call the office.</p>
+        <div class="grid md:grid-cols-2 gap-5">
+          <label class="block"><span class="eyebrow block mb-2">First name</span><input name="first" required class="w-full border border-line bg-white px-4 py-3 text-[15px]"></label>
+          <label class="block"><span class="eyebrow block mb-2">Last name</span><input name="last" required class="w-full border border-line bg-white px-4 py-3 text-[15px]"></label>
+        </div>
+        <label class="block mt-5"><span class="eyebrow block mb-2">Phone</span><input name="phone" type="tel" required class="w-full border border-line bg-white px-4 py-3 text-[15px]"></label>
+        <label class="block mt-5"><span class="eyebrow block mb-2">Reason for visit</span><select name="reason" class="w-full border border-line bg-white px-4 py-3 text-[15px]"><option>Skin check / mole</option><option>Acne</option><option>Rash or eczema</option><option>Psoriasis</option><option>Cosmetic consultation</option><option>Other</option></select></label>
+        <label class="block mt-5"><span class="eyebrow block mb-2">Anything we should know?</span><textarea name="notes" rows="3" class="w-full border border-line bg-white px-4 py-3 text-[15px]"></textarea></label>
+        <button type="submit" class="btn btn-copper mt-8 border-0 cursor-pointer">Send request</button>
+        <p class="text-slate text-xs mt-4">Please do not include medical details beyond what is needed to schedule. This form is not for emergencies.</p>
+      </form>
+    </div>
+  </section>
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-graphite text-ivory/75">
+    <div class="max-w-wrap mx-auto px-6 pt-20 pb-10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <div class="inline-block bg-white p-2"><img src="../assets/img/current-logo.png" alt="Stone Dermatology" class="h-10 w-auto"></div>
+          <p class="mt-6 max-w-xs text-[15px] leading-relaxed">Medical, surgical and cosmetic dermatology in Sterling Heights, Michigan. Family practice since 1956.</p>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Care</p>
+          <ul class="space-y-3 text-[15px]">
+            <li><a id="f-medical" href="index.html#care">Medical dermatology</a></li>
+            <li><a id="f-surgical" href="index.html#care">Surgical dermatology</a></li>
+            <li><a id="f-spa" href="index.html#spa">Esthetic Dermatology Spa</a></li>
+            <li><a id="f-journal" href="journal.html">Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Patients</p>
+          <ul class="space-y-3 text-[15px]">
+            <li><a id="f-appt" href="index.html#visit">Request an appointment</a></li>
+            <li><a id="f-insurance" href="index.html#visit">Insurance &amp; first visit</a></li>
+            <li><a id="f-portal" href="#portal">Patient portal</a></li>
+            <li><a id="f-forms" href="#forms">New patient forms</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="eyebrow !text-ivory/60 mb-5">Office</p>
+          <ul class="space-y-3 text-[15px]">
+            <li>14460 Lakeside Circle, Suite 100<br>Sterling Heights, MI 48313</li>
+            <li><a id="f-phone" href="tel:+15866853285">(586) 685-3285</a> · Fax (586) 685-3286</li>
+            <li><a id="f-email" href="mailto:stone.derm@gmail.com">stone.derm@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-16 pt-6 border-t border-ivory/15 flex flex-wrap justify-between gap-4 text-xs text-ivory/50">
+        <span>© 2026 Stone Dermatology</span><span>Privacy · Accessibility · Notice of privacy practices</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- mobile sticky bar -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-50 grid grid-cols-2 border-t border-line bg-ivory">
+    <a id="m-call" href="tel:+15866853285" class="flex items-center justify-center gap-2 h-14 font-medium text-[15px]"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a>
+    <a id="m-book" href="index.html#visit" class="flex items-center justify-center h-14 font-medium text-[15px] bg-copper text-white">Request an appointment</a>
+  </div>
+  <a href="../index.html" class="fixed left-4 bottom-20 lg:bottom-4 z-[60] text-[11px] tracking-[.1em] uppercase font-medium bg-graphite text-ivory px-3 py-2 no-underline opacity-90">Design concept C · back to options</a>
+</div>
+<script>
+(function(){if(!('IntersectionObserver' in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))})();
+</script>
+<script src="../assets/posts.js"></script>
+<script>StonePosts.renderList('#latest-posts', 3);</script>
+</body>
+</html>

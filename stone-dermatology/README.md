@@ -10,6 +10,7 @@ stone-dermatology/
 ├── index.html            Options landing page (side-by-side comparison)
 ├── option-a/             "Dermatoscope" — clinical, cool teal, geometric type
 ├── option-b/             "Lakeside Journal" — warm editorial, serif, journal-first
+├── option-c/             "Precision" — premium photography-forward, graphite/ivory/copper, compiled Tailwind
 ├── content/posts.json    Shared post feed (both options read it)
 ├── content/editorial-calendar.md
 ├── assets/posts.js       Renders the feed; assets/img holds provider photos
@@ -41,3 +42,6 @@ Base directory and Publish directory to `stone-dermatology`. The appointment for
 
 ## Not yet on the concept pages
 Privacy policy, accessibility statement, HIPAA notice, online scheduling integration, Google Maps embed.
+
+## Option C and Superdesign
+Option C was authored from `.superdesign/design-system.md` and imported onto the Superdesign canvas (project "Stone Dermatology — Option C Precision", draft b38e6259-5d0c-4c94-bcd0-196f5d9d7ea3) because the Personal team had no generation credits. The canvas version lives in `.superdesign/tmp/` (ignored); the repo version is built by `/tmp/.../build_c.py` logic: same template, compiled Tailwind in `option-c/tailwind.css`, inline SVG icons.

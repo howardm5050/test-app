@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stone Dermatology · Website redesign concepts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Sora:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Sora:wght@600&family=DM+Sans:opsz,wght@9..40,500&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1B2420;--muted:#5A665F;--line:#DDE2DC;--paper:#F8F8F5}
 *{box-sizing:border-box}body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
@@ -13,6 +13,8 @@ header{padding:72px 0 40px}header h1{font-family:"Bodoni Moda",serif;font-weight
 header p{font-size:18px;color:var(--muted);max-width:680px}
 .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#5C7A89}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:24px 0 64px}
+.grid--3{grid-template-columns:1fr 1fr 1fr}.grid--3 .preview iframe{transform:scale(.29)}.grid--3 .card h2{font-size:24px}
+.card--c h2{font-family:"DM Sans",system-ui,sans-serif;font-weight:500;letter-spacing:-.03em;color:#17191B}
 .card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .card:hover{transform:translateY(-3px);box-shadow:0 30px 50px -40px rgba(0,0,0,.4)}
 .preview{aspect-ratio:16/10;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
@@ -31,19 +33,20 @@ header p{font-size:18px;color:var(--muted);max-width:680px}
 .compare h2{font-family:"Bodoni Moda",serif;font-weight:500;font-size:28px;margin:0 0 18px}
 table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .tag{display:inline-block;background:#F0E3D3;color:#22372E;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;margin-bottom:12px}
-@media(max-width:860px){.grid,.notes{grid-template-columns:1fr}.preview iframe{transform:scale(.35)}}
+@media(max-width:1100px){.grid--3{grid-template-columns:1fr 1fr}.grid--3 .preview iframe{transform:scale(.4)}}
+@media(max-width:860px){.grid,.grid--3,.notes{grid-template-columns:1fr}.preview iframe,.grid--3 .preview iframe{transform:scale(.35)}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
   <span class="tag">Design concepts · Dec 2026 · Not the live site</span>
   <p class="label">stonedermatology.com</p>
-  <h1>Two directions for the new Stone Dermatology website.</h1>
-  <p>Both are built from the practice's real content: the three providers, the full cosmetic menu, office hours, insurance policy and seventy-year history. Both share the same journal feed, so a new post every week or two appears on either design automatically. Click a card to open the full concept.</p>
+  <h1>Three directions for the new Stone Dermatology website.</h1>
+  <p>All three are built from the practice's real content: the three providers, the full cosmetic menu, office hours, insurance policy and seventy-year history. They share one journal feed, so a new post every week or two appears on every design automatically. Click a card to open the full concept.</p>
 </div></header>
 
 <main class="wrap">
-  <div class="grid">
+  <div class="grid grid--3">
     <a class="card card--a" href="option-a/index.html">
       <div class="preview"><iframe src="option-a/index.html" title="Option A preview" tabindex="-1" loading="lazy"></iframe></div>
       <div class="card__body">
@@ -66,12 +69,23 @@ table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left
         <span class="cta">Open Option B →</span>
       </div>
     </a>
+    <a class="card card--c" href="option-c/index.html">
+      <div class="preview"><iframe src="option-c/index.html" title="Option C preview" tabindex="-1" loading="lazy"></iframe></div>
+      <div class="card__body">
+        <p class="label">Option C</p>
+        <h2>Precision</h2>
+        <p>Premium and photography-forward. Graphite and ivory with one copper accent, large quiet type, square corners, full-bleed image bands. Oversized numerals carry real facts: 15 minutes for a skin exam, 3 providers, 1956.</p>
+        <div class="swatches"><span style="background:#17191B"></span><span style="background:#B5713C"></span><span style="background:#E8E2D8"></span><span style="background:#F5F2EC"></span><span style="background:#fff"></span></div>
+        <ul><li>Keeps the current SD monogram as the logo</li><li>Sticky call / request bar on phones</li><li>Best if the goal is a destination-practice feel for cosmetic and medical alike</li></ul>
+        <span class="cta">Open Option C →</span>
+      </div>
+    </a>
   </div>
 
   <div class="compare">
     <h2>What changes from the current site</h2>
     <table>
-      <tr><th>Area</th><th>Today</th><th>Both concepts</th></tr>
+      <tr><th>Area</th><th>Today</th><th>All concepts</th></tr>
       <tr><td>First impression</td><td>Logo, one line of text, two paragraphs, testimonial rotator</td><td>A clear statement of who you are, what you treat, and how to book, above the fold</td></tr>
       <tr><td>Booking</td><td>Phone number in the header; "Schedule an appointment" links to Contact</td><td>Phone plus an appointment-request form that works the day it is deployed (Netlify Forms); online scheduling can be connected later</td></tr>
       <tr><td>Services</td><td>Separate pages for Medical Spa and Cosmetic; medical services described in one paragraph</td><td>Medical, surgical and cosmetic each listed by condition and treatment on the homepage, with the full spa menu</td></tr>
@@ -84,7 +98,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left
 
   <div class="notes">
     <div><h3>How the weekly posts work</h3><p>Posts are plain entries in one file. Every other Monday a draft for the next topic in the calendar is sent to the office; a provider approves or edits it, and it goes live. No web developer needed. A staff login (Decap CMS) is the alternative if the office prefers to type posts in directly.</p></div>
-    <div><h3>Still to decide</h3><ul><li>Which direction, or a blend (for example A's structure with B's warmth)</li><li>New provider portraits and a few office photos</li><li>Online scheduling vendor and patient portal links</li><li>Keep the SD monogram or refresh it</li></ul></div>
+    <div><h3>Still to decide</h3><ul><li>Which direction, or a blend (for example A's structure with B's warmth or C's photography)</li><li>New provider portraits and a few office photos</li><li>Online scheduling vendor and patient portal links</li><li>Keep the SD monogram or refresh it</li></ul></div>
     <div><h3>Facts to confirm before launch</h3><ul><li>Hours and insurance list (taken from the current site)</li><li>Allē rewards participation (from the Allē directory)</li><li>Dr. Stone's bio details and book title</li><li>Any services added or retired since the site was last updated</li></ul></div>
   </div>
 </main>
