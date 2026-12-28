@@ -1,0 +1,11 @@
+# Deploy this folder as a Netlify site.
+# Dashboard settings: Base directory = stone-dermatology, Publish directory = stone-dermatology (or ".")
+# Or drag-and-drop this folder at https://app.netlify.com/drop
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"
