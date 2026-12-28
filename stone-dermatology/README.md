@@ -1,5 +1,8 @@
 # Stone Dermatology — redesign concepts
 
+Live demo: https://stone-dermatology-concepts.netlify.app (Netlify project `stone-dermatology-concepts`, team Humboldt).
+Redeploy after changes: from this folder run the deploy command the Netlify MCP `deploy-site` operation returns, or drag the folder onto app.netlify.com/drop.
+
 Two design directions for stonedermatology.com, built as a static site ready for Netlify.
 
 ```
