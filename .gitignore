@@ -71,3 +71,4 @@ Thumbs.db
 
 # Netlify CLI state
 .netlify/
+.superdesign/tmp/
