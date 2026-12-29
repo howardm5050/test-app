@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone Dermatology · Website implementation proposal · Humboldt Group</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<style>
+:root{--red:#B31B1B;--red-dark:#8f1515;--red-lt:#fdf2f2;--charcoal:#1c1c1c;--gray:#4a4a4a;--mid:#7a7a7a;--rule:#e5e5e5;--bg:#fff;--off:#f8f7f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--charcoal);background:var(--bg);line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+a{color:var(--red)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;letter-spacing:-.01em;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px;text-decoration:none;color:var(--charcoal)}
+.hg{width:34px;height:34px;border-radius:6px;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;letter-spacing:.02em}
+.pill{border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--gray);white-space:nowrap}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:12px 22px;border-radius:6px;border:0;cursor:pointer}
+.btn:hover{background:var(--red-dark)}
+.ghost{color:var(--charcoal);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid var(--charcoal);padding-bottom:2px}
+.nav-right{display:flex;gap:14px;align-items:center}
+@media(max-width:700px){.pill{display:none}}
+section{padding:88px 0}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:14px}
+.hero{padding:96px 0 80px}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;max-width:860px}
+.hero h1 em{color:var(--red);font-style:italic}
+.hero p.sub{font-size:19px;color:var(--gray);max-width:680px;margin:26px 0 34px;font-weight:300}
+.ctas{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.meta{margin-top:40px;font-size:13px;color:var(--mid)}
+.proof{background:var(--charcoal);color:#fff;padding:44px 0}
+.proof .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px}
+.proof .n{font-family:"Playfair Display",serif;font-size:40px;font-weight:700;line-height:1}
+.proof .n span{color:var(--red);font-size:24px}
+.proof .l{font-size:13px;color:#bdbdbd;margin-top:8px}
+h2.title{font-size:clamp(28px,3.4vw,40px);line-height:1.15;max-width:760px}
+p.lead{font-size:17px;color:var(--gray);max-width:720px;margin:18px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:32px}
+.card .ic{font-size:26px;margin-bottom:14px}
+.card h3{font-size:20px;margin-bottom:10px;font-family:Inter,sans-serif;font-weight:600;letter-spacing:0}
+.card p{margin:0;color:var(--gray);font-size:15px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--gray);font-size:15px}
+.card li{margin:4px 0}
+.off{background:var(--off)}
+.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:40px}
+.opt{border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:#fff;text-decoration:none;color:inherit;display:block}
+.opt .shot{aspect-ratio:16/10;background:var(--off);overflow:hidden;position:relative;border-bottom:1px solid var(--rule)}
+.opt .shot iframe{width:1280px;height:800px;transform:scale(.21);transform-origin:0 0;border:0;pointer-events:none;position:absolute;left:0;top:0}
+.opt .body{padding:20px 24px}
+.opt .body b{display:block;font-size:16px;margin-bottom:4px}
+.opt .body span{font-size:14px;color:var(--gray)}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);font-weight:600;background:var(--off)}
+tr:last-child td{border-bottom:0}
+td.num{font-family:"Playfair Display",serif;font-size:22px}
+.tscroll{overflow-x:auto}
+@media(max-width:600px){th,td{padding:10px 12px;font-size:14px}td.num{font-size:18px}.fill{white-space:normal}}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start;margin-top:40px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.timeline{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--rule)}
+.timeline li:last-child{border-bottom:1px solid var(--rule)}
+.timeline .wk{font-family:"Playfair Display",serif;font-size:22px;color:var(--red)}
+.timeline b{display:block;font-size:16px;margin-bottom:4px}
+.timeline span{color:var(--gray);font-size:15px}
+.fill{background:#fff3b0;padding:0 6px;border-radius:3px;border-bottom:2px solid #e2b800}
+.note{font-size:13px;color:var(--mid);margin-top:14px}
+.cta{background:var(--charcoal);color:#fff;text-align:center;padding:88px 0}
+.cta h2{font-size:clamp(28px,3.4vw,40px);color:#fff}
+.cta p{color:#bdbdbd;max-width:560px;margin:16px auto 30px;font-size:16px}
+.cta .alt{margin-top:18px;font-size:14px;color:#bdbdbd}.cta .alt a{color:#fff}
+footer{padding:36px 0;font-size:13px;color:var(--mid);border-top:1px solid var(--rule)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.check{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.check li{padding-left:30px;position:relative;font-size:15px;color:var(--gray)}
+.check li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--red-lt);border:1.5px solid var(--red)}
+.check li::after{content:"";position:absolute;left:5px;top:10px;width:6px;height:4px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><span class="hg">HG</span>Humboldt Group Advisors</a>
+  <div class="nav-right"><span class="pill">Prepared for Stone Dermatology</span><a class="btn" href="#next">Approve &amp; start</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="eyebrow">Website implementation proposal · Sterling Heights, Michigan</div>
+  <h1>A new stonedermatology.com in six weeks, with <em>fresh content every other week</em> and no hosting bill.</h1>
+  <p class="sub">You have seen three design directions. This is the plan to turn the one you pick into the live site: what gets built, what it costs, what it saves, and what I need from you and the office to get there.</p>
+  <div class="ctas"><a class="btn" href="#plan">Read the plan</a><a class="ghost" href="https://stone-dermatology-concepts.netlify.app" target="_blank" rel="noopener">Revisit the three options</a></div>
+  <p class="meta">Prepared for Richard A. Stone, MD · December 29, 2026 · Howard Michalski, Humboldt Group Advisors</p>
+</div></header>
+
+<div class="proof"><div class="wrap">
+  <div><div class="n">6 <span>weeks</span></div><div class="l">From your go-ahead to the new site live on stonedermatology.com</div></div>
+  <div><div class="n">$0</div><div class="l">Monthly hosting on the new platform. Your current host's bill goes away.</div></div>
+  <div><div class="n">26</div><div class="l">Journal posts planned for the first year, eight already written</div></div>
+  <div><div class="n">1956</div><div class="l">Seventy years of history the new site finally leads with</div></div>
+</div></div>
+
+<section id="today"><div class="wrap">
+  <div class="eyebrow">Where the site is today</div>
+  <h2 class="title">A 2015 WordPress build on a local agency's shared server, with no way to publish anything new.</h2>
+  <p class="lead">I looked under the hood before writing this. Three things matter for the plan.</p>
+  <div class="cards">
+    <div class="card"><div class="ic">🏢</div><h3>Two vendors, two bills</h3><p>The site is hosted by Smart Link Solutions in Wixom on a shared WordPress server. The domain name is registered separately at GoDaddy and is paid through August 2027. Moving the site ends the Smart Link relationship. GoDaddy stays, at about $20 a year.</p></div>
+    <div class="card"><div class="ic">📝</div><h3>No blog, no posts, ever</h3><p>The site has ten pages and zero posts. The "news" the office produces today, seasonal specials, the sclerotherapy flyer, product photos, gets dropped onto existing pages as images. Nothing is dated, nothing is searchable, and Google has nothing new to index.</p></div>
+    <div class="card"><div class="ic">👤</div><h3>Someone in-house already edits</h3><p>Since August 2025 a staff login named Dylan has made 31 of 32 uploads and built the Skincare Products page. That is good news: the office has a willing editor. The new site gives that person a simpler tool and a real publishing slot instead of Divi page-builder work.</p></div>
+  </div>
+</div></section>
+
+<section class="off" id="build"><div class="wrap">
+  <div class="eyebrow">What gets built</div>
+  <h2 class="title">One of the three directions, finished, with your edits and your photos.</h2>
+  <p class="lead">Every option is built from the practice's real content already. Pick one, or tell me which parts of each you like, and I finish it.</p>
+  <div class="options">
+    <a class="opt" href="https://stone-dermatology-concepts.netlify.app/option-a/" target="_blank" rel="noopener"><div class="shot"><iframe src="../option-a/index.html" title="Option A" tabindex="-1" loading="lazy"></iframe></div><div class="body"><b>Option A · Dermatoscope</b><span>Clinical and clear. Modern medical practice first.</span></div></a>
+    <a class="opt" href="https://stone-dermatology-concepts.netlify.app/option-b/" target="_blank" rel="noopener"><div class="shot"><iframe src="../option-b/index.html" title="Option B" tabindex="-1" loading="lazy"></iframe></div><div class="body"><b>Option B · Lakeside Journal</b><span>Warm and editorial. The journal is the front door.</span></div></a>
+    <a class="opt" href="https://stone-dermatology-concepts.netlify.app/option-c/" target="_blank" rel="noopener"><div class="shot"><iframe src="../option-c/index.html" title="Option C" tabindex="-1" loading="lazy"></iframe></div><div class="body"><b>Option C · Precision</b><span>Premium and photography-forward. Keeps the SD monogram.</span></div></a>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>Pages</h3><ul><li>Home</li><li>Medical &amp; surgical dermatology</li><li>Esthetic Dermatology Spa and full treatment menu</li><li>Skincare products (the Simply Derm line)</li><li>Providers, with corrected bios</li><li>Patients: insurance, first visit, forms, portal</li><li>Visit: hours, map, directions</li><li>Journal, with one page per post</li></ul></div>
+    <div class="card"><h3>Working parts</h3><ul><li>Appointment request form that emails the front desk the moment a patient sends it, tested with staff before launch</li><li>Click-to-call and a sticky Call / Request bar on phones</li><li>Patient portal and new-patient-forms links wired to the real destinations</li><li>Online booking connected if your scheduling software supports it</li><li>Secure (https), fast, and accessible to screen readers</li></ul></div>
+    <div class="card"><h3>Photography and search</h3><ul><li>Coordinate a one-hour shoot: three provider portraits plus office and treatment-room shots to replace the 2015 photos and the stock images</li><li>Page titles and descriptions written for "dermatologist Sterling Heights" searches</li><li>Google Business Profile checked and linked</li><li>Basic visitor statistics, privacy-friendly, no cookie banner needed</li></ul></div>
+  </div>
+</div></section>
+
+<section id="hosting"><div class="wrap">
+  <div class="eyebrow">Hosting</div>
+  <h2 class="title">Modern hosting for a site like this costs nothing. I would rather you keep the money.</h2>
+  <div class="two">
+    <div>
+      <p class="lead" style="margin-top:0">The new site is plain, fast web pages rather than a WordPress database, so it can run on Netlify's free tier indefinitely. That is the same platform the demo is on now. There is no server to patch, no plugin to update, and nothing for a hacker to log into.</p>
+      <p class="lead">The appointment form is included free up to 100 requests a month. If the practice ever gets more than that through the website, the paid tier is $19 a month, and that would be a good problem.</p>
+      <p class="lead">Your domain stays exactly where it is at GoDaddy. On launch day we point it at the new site, a five-minute change, and the old site is archived and the Smart Link plan cancelled.</p>
+    </div>
+    <div>
+      <div class="tscroll"><table>
+        <thead><tr><th>Line item</th><th>Today</th><th>After</th></tr></thead>
+        <tbody>
+          <tr><td>Website hosting</td><td>Smart Link Solutions plan<br><span class="fill">$___ / mo from your invoice</span></td><td class="num">$0</td></tr>
+          <tr><td>Appointment form</td><td>Included in above</td><td>$0 to 100/mo<br><small>$19/mo beyond that</small></td></tr>
+          <tr><td>Domain renewal (GoDaddy)</td><td>About $20 / yr</td><td>About $20 / yr</td></tr>
+          <tr><td>Security certificate</td><td>Included</td><td>Included, automatic</td></tr>
+          <tr><td>WordPress and plugin updates</td><td>Vendor's job</td><td>None needed</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">I will need your most recent Smart Link invoice to fill in the one blank. Everything else above is public pricing.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="off" id="content"><div class="wrap">
+  <div class="eyebrow">Fresh content</div>
+  <h2 class="title">A new post every other week, approved by you in one reply.</h2>
+  <div class="two">
+    <div>
+      <p class="lead" style="margin-top:0">Eight posts are written and dated already: winter eczema, when to have a mole checked, retinoids in winter, sunscreen in a Michigan winter, Botox timing before an event, hand dermatitis, psoriasis in cold weather, and chemical peels in the off-season. A 26-week calendar sits behind them, tied to the seasons patients actually ask about.</p>
+      <p class="lead">The routine is simple. Every other week you, or the provider you name, get a draft by email. You reply with a yes or with corrections. It goes live, shows on the home page, and gets a page of its own that Google can find. No logging in, no developer.</p>
+      <p class="lead">The seasonal specials the office already makes get a home too. A promotion becomes a dated post with a photo, not an image pasted onto the spa page.</p>
+    </div>
+    <div class="card">
+      <h3>Who does what</h3>
+      <ul class="check">
+        <li><b>You or a provider:</b> read a draft every other week, reply yes or with edits. Ten minutes.</li>
+        <li><b>The office (Dylan or whoever you name):</b> hours changes, holiday closures, specials. Simple login, no page builder.</li>
+        <li><b>Me:</b> write and schedule the posts, keep the site current, handle anything bigger, answer the phone when something looks wrong.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="plan"><div class="wrap">
+  <div class="eyebrow">Timeline</div>
+  <h2 class="title">Six weeks from go-ahead to live, most of it on my side.</h2>
+  <ol class="timeline">
+    <li><span class="wk">Week 1</span><div><b>Decide and gather</b><span>You pick the direction and return the questions I sent. We book the photographer. I get the GoDaddy login and the WordPress admin login from Dylan and take a full backup of the current site.</span></div></li>
+    <li><span class="wk">Weeks 2–3</span><div><b>Build</b><span>I finish the chosen design with your edits, write the remaining pages, drop in the new photos, and wire the appointment form, portal and forms links.</span></div></li>
+    <li><span class="wk">Week 4</span><div><b>Your review</b><span>You and the staff click through a private preview. Two rounds of changes are included.</span></div></li>
+    <li><span class="wk">Week 5</span><div><b>Test and switch</b><span>The front desk sends test appointment requests and confirms they arrive. We point stonedermatology.com at the new site. The old site stays reachable for 30 days as a safety net.</span></div></li>
+    <li><span class="wk">Week 6</span><div><b>Live, and the first post</b><span>Launch, Google notified, Smart Link cancelled. The journal starts its every-other-week rhythm.</span></div></li>
+  </ol>
+</div></section>
+
+<section class="off" id="investment"><div class="wrap">
+  <div class="eyebrow">Investment</div>
+  <h2 class="title">One fee to build it. One small monthly fee to keep it fresh.</h2>
+  <div class="two">
+    <div class="tscroll"><table>
+      <thead><tr><th>Item</th><th>What it covers</th><th>Fee</th></tr></thead>
+      <tbody>
+        <tr><td><b>Build and launch</b></td><td>Everything in "What gets built": chosen design finished, all pages, forms, photo-shoot coordination, two review rounds, launch and domain switch, 30 days of post-launch fixes.</td><td class="num"><span class="fill">$_____</span></td></tr>
+        <tr><td><b>Content and care</b><br><small>monthly, cancel any time</small></td><td>Two journal posts a month, written and published after your approval. Seasonal specials posted. Hours and small edits handled same day. Site monitored.</td><td class="num"><span class="fill">$____ / mo</span></td></tr>
+        <tr><td><b>Hosting</b></td><td>Netlify free tier. Domain stays at GoDaddy.</td><td class="num">$0</td></tr>
+        <tr><td><b>Photographer</b><br><small>pass-through</small></td><td>One hour on site, portraits and office shots. Billed by the photographer directly; I will get two quotes.</td><td>Est. <span class="fill">$___–$___</span></td></tr>
+      </tbody>
+    </table></div>
+    <div>
+      <div class="card">
+        <h3>Terms</h3>
+        <ul class="check">
+          <li>Half of the build fee at go-ahead, half at launch.</li>
+          <li>Monthly fee starts the month after launch. Stop it whenever you like; the site keeps working.</li>
+          <li>You own everything: the domain, the hosting account, the design files, the words and the photos. If we part ways, I hand over the logins and walk away clean.</li>
+          <li>No contract term, no auto-renewal.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="next"><div class="wrap">
+  <div class="eyebrow">What I need from you</div>
+  <h2 class="title">Five things, and only the first one is urgent.</h2>
+  <ul class="check" style="max-width:720px;font-size:16px">
+    <li>Your pick of A, B or C, or the mix, plus your answers to the fifteen questions I emailed.</li>
+    <li>The GoDaddy login for stonedermatology.com, or a quick call with whoever has it.</li>
+    <li>An introduction to Dylan, and the WordPress admin login if the office holds it.</li>
+    <li>Your most recent Smart Link invoice, so the savings line is a real number.</li>
+    <li>A name: who approves posts, and who at the front desk tests the appointment form.</li>
+  </ul>
+</div></section>
+
+<div class="cta"><div class="wrap">
+  <h2>Say the word and I start Monday.</h2>
+  <p>Reply to the email this came with, call me, or grab a slot and we walk through it together in twenty minutes.</p>
+  <a class="btn" href="#" onclick="Calendly.initPopupWidget({url:'https://calendly.com/hkm-humboldt'});return false;">Schedule a conversation</a>
+  <p class="alt">Or call <a href="tel:+13039941280">(303) 994-1280</a> · <a href="mailto:howard.michalski@gmail.com">howard.michalski@gmail.com</a></p>
+</div></div>
+
+<footer><div class="wrap"><span>© 2026 Humboldt Group Advisors LLC</span><span><a href="https://www.humboldtllc.com">humboldtllc.com</a> · Prepared for Stone Dermatology, Sterling Heights, Michigan</span></div></footer>
+</body>
+</html>
